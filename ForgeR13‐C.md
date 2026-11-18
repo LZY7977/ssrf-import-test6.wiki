@@ -1,1 +1,0 @@
-cycle C accept test
